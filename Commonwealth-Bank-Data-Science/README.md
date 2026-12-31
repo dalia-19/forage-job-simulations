@@ -1,49 +1,59 @@
 # 📊 Commonwealth Bank | Introduction to Data Science
 
-## 📌 Descripción
+## 📌 Descripción del proyecto
 
-Simulación profesional de introducción a la Ciencia de Datos realizada a través de la plataforma Forage y desarrollada por Commonwealth Bank.
+Simulación profesional de Ciencia de Datos realizada a través de la plataforma **Forage**, basada en actividades del equipo de Data Science de Commonwealth Bank.
 
-Esta experiencia me permitió ampliar mis conocimientos sobre el análisis y la gestión de datos, así como familiarizarme con competencias técnicas relacionadas con la Ciencia de Datos en un entorno empresarial simulado.
+Durante esta experiencia desarrollé actividades prácticas relacionadas con la gestión de datos, la ingeniería de datos, la protección de información personal y el diseño de bases de datos.
 
-## 🎯 Objetivos de aprendizaje
+## 🎯 Actividades realizadas
 
-- Comprender conceptos fundamentales de Ciencia de Datos.
-- Familiarizarme con el análisis y la gestión de información.
-- Conocer la importancia de la privacidad y protección de datos.
-- Explorar conceptos relacionados con la arquitectura y el diseño de bases de datos.
-- Reforzar conocimientos de análisis estadístico.
+### 1. Ingeniería y procesamiento de datos
+- Trabajé en la creación de pipelines de ingeniería de datos.
+- Desarrollé procesos orientados a la agregación y extracción de información relevante de conjuntos de datos.
+- Apliqué conceptos de procesamiento de datos para facilitar la toma de decisiones basada en información.
 
-## 🛠️ Competencias asociadas a la simulación
+### 2. Privacidad y protección de datos
+- Realicé actividades de anonimización de información personal en conjuntos de datos.
+- Apliqué conceptos relacionados con la privacidad y protección de datos.
+- Comprendí la importancia de gestionar información sensible de manera responsable.
 
-- **Data Analysis:** análisis de datos.
-- **Statistical Analysis:** análisis estadístico.
-- **Data Management:** gestión de datos.
-- **Data Architecture:** arquitectura de datos.
-- **Database Design:** diseño de bases de datos.
-- **Data Privacy & Protection:** privacidad y protección de datos.
-- **API Development:** desarrollo de API.
-- **Microsoft Excel:** herramientas de análisis.
-- **Software Documentation:** documentación técnica.
+### 3. Análisis de datos de redes sociales
+- Propuse enfoques de análisis para obtener información relevante a partir de datos de redes sociales.
+- Identifiqué posibles aplicaciones del análisis de datos para apoyar decisiones empresariales.
+
+### 4. Diseño de bases de datos
+- Desarrollé propuestas de diseño de bases de datos estructuradas.
+- Apliqué conceptos de organización y gestión eficiente de la información.
+
+## 🛠️ Competencias desarrolladas
+
+- Data Analysis
+- Data Engineering
+- Data Management
+- Data Privacy & Anonymization
+- Database Design
+- Data Architecture
+- Statistical Analysis
 
 ## 📚 Aprendizaje
 
-La simulación me permitió familiarizarme con diferentes áreas de la Ciencia de Datos y comprender la importancia de gestionar, analizar y proteger la información.
+Esta simulación me permitió reforzar mis conocimientos sobre el ciclo de vida de los datos, desde su preparación y procesamiento hasta su análisis y protección.
 
-Esta experiencia complementa mi formación académica en Analítica Web y Big Data y mi interés profesional por el análisis de datos y la Ciencia de Datos.
+Además, complementa mi formación en **Analítica Web y Big Data** y mi interés profesional por la Ciencia de Datos y la Ingeniería de Datos.
 
 ## 🏆 Certificación
 
 - **Empresa:** Commonwealth Bank
 - **Plataforma:** Forage
-- **Programa:** Introduction to Data Science
-- **Finalización:** 11 de noviembre de 2026
+- **Programa:** Introduction to Data Science Job Simulation
+- **Fecha de finalización:** 11 de noviembre de 2026
 - **Estado:** Completado
 
 ## ℹ️ Nota
 
-Este repositorio documenta una simulación educativa realizada en Forage.
+Este proyecto corresponde a una simulación profesional educativa realizada mediante Forage.
 
-No representa una relación laboral con Commonwealth Bank.
+No constituye una experiencia laboral ni implica una relación contractual con Commonwealth Bank.
 
-No se incluyen materiales originales ni soluciones de las actividades de la plataforma.
+Los materiales originales y las soluciones de la plataforma no se publican en este repositorio.
